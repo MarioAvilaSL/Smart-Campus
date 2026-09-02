@@ -1,0 +1,12 @@
+# Backend de Smart Campus (server.py)
+
+Flask + psycopg2 + bcrypt + daqhats (MCC118). Ejecutar en la Raspberry Pi.
+
+# daqhats solo está disponible para arquitecturas de Raspberry Pi (armhf/arm64).
+# En una PC de desarrollo ciérralo si no está disponible, o usa USE_MOCK=1.
+
+Flask>=3.0
+flask-cors>=4.0
+psycopg2-binary>=2.9
+bcrypt>=4.0
+daqhats>=1.8
