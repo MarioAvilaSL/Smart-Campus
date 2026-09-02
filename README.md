@@ -1,6 +1,6 @@
 # Smart Campus — Plataforma IoT de Supervisión Eléctrica Multicanal
 
-Tesis universitaria. Sistema embebido (Raspberry Pi + DAQ) que mide tensión y corriente en 8 canales
+Sistema embebido (Raspberry Pi + DAQ) que mide tensión y corriente en 8 canales
 (7 puntos de consumo + 1 entrada de fase) mediante un **MCC118**, calcula valores RMS, los almacena en
 **PostgreSQL**, expone una **API Flask** y los visualiza en un **dashboard web** desplegado en Cloudflare.
 
