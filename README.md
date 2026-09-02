@@ -13,13 +13,15 @@ Sistema embebido (Raspberry Pi + DAQ) que mide tensión y corriente en 8 canales
 - **Informes** y **Configuración**: gestión de usuarios (admin/viewer), canales, factores de calibración y umbrales.
 - **Doble fuente de datos**: backend real en la Pi o simulación pura en el navegador (`localStorage`).
 
-## Arquitectura en una frase
+## Arquitectura
 
 ```
 [MCC118/relés] ⇄ [server.py · Flask · Pi] ⇄ [PostgreSQL]
                      │
                      └─ API HTTP ⇄ [Dashboard · React/TanStack · Cloudflare]
 ```
+
+![Diagrama del proyecto](diagrama.jpg)
 
 Detalles en [`docs/architecture.md`](docs/architecture.md).
 
@@ -44,6 +46,7 @@ smartcampus/
 ├── database/
 │   ├── schema.sql       # Esquema de PostgreSQL (sin datos)
 │   └── seed.sql         # Config inicial + usuario demo (sin datos reales)
+├── diagrama.jpg         # Diagrama del proyecto
 ├── docs/                # Documentación (instalación, Pi, DB, API, Cloudflare, arquitectura)
 ├── wrangler.jsonc       # Config de despliegue Cloudflare
 └── vite.config.ts       # Dev server + proxy /api → Pi

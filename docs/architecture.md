@@ -1,5 +1,7 @@
 # Arquitectura
 
+![Diagrama del proyecto](../diagrama.jpg)
+
 ## Vista general
 
 ```
