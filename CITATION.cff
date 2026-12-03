@@ -3,8 +3,7 @@ message: "Si utiliza este software o sus datos de referencia, cítelo con los me
 title: "Smart Campus: plataforma IoT de supervisión eléctrica multicanal"
 type: software
 version: 1.0.0
-# Ajustar a la fecha real en que se publique el Release en GitHub (AAAA-MM-DD)
-date-released: 2026-12-02
+date-released: 2026-12-03
 license: MIT
 repository-code: "https://github.com/MarioAvilaSL/Smart-Campus"
 abstract: >-
@@ -43,5 +42,7 @@ authors:
     affiliation: "Universidad Técnica de Machala, El Oro, Ecuador"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24769020"
-    description: "Versión v1.0.0 archivada en Zenodo"
+    value: "10.5281/zenodo.24769019"
+    description: "DOI de concepto en Zenodo (todas las versiones)"
+# Cuando el artículo esté publicado, agregar aquí un bloque preferred-citation
+# con los datos de la Revista Odigos.
