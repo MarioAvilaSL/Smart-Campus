@@ -79,10 +79,16 @@ Guías completas:
 
 - **Este repositorio no contiene datos de producción.** El dump original se reemplazó por `database/schema.sql`
   (esquema) y `database/seed.sql` (config + un usuario demo).
-- **Usuario demo**: `admin` / `admin123` → cámbialo tras el primer inicio desde **Configuración**.
+- **Credenciales de demostración**: el usuario `admin` / `admin123` y la contraseña de base de datos `1234`
+  (valor por defecto de `PGPASSWORD`) son **solo de demostración**: cámbielas antes de cualquier uso real.
 - Variables de entorno documentadas en [`.env.example`](.env.example) (credenciales DB, `USE_MOCK`).
-- La autenticación es local al navegador (`localStorage`): la API valida contra `app_users` (bcrypt)
-  pero no emite sesiones. No añadir supuestos de autenticación server-side.
+- **Autenticación limitada**: la API valida credenciales contra `app_users` (bcrypt) pero no emite sesiones, y sus
+  endpoints (incluidos el control de relés, la modificación de la configuración y la gestión de usuarios) no exigen
+  autenticación en el servidor.
+- **Aviso de seguridad eléctrica**: el control remoto de relés puede conmutar cargas reales. **No exponga la API a
+  internet** sin añadir autenticación, control de acceso y protecciones eléctricas adecuadas. Las pruebas del
+  artículo asociado se realizaron en una red privada de laboratorio.
+- Los relés del módulo utilizado tienen un límite nominal de 10 A; no conmute cargas superiores.
 
 ## Comandos
 
@@ -95,3 +101,19 @@ Guías completas:
 | `npm run lint` | ESLint |
 | `npm run format` | Prettier |
 | `npx tsc --noEmit` | Typecheck (no hay script `typecheck`) |
+
+
+
+Cómo citar
+
+Si utiliza este software, cite la versión archivada en Zenodo (DOI en la insignia superior) y el artículo asociado:
+
+Ávila León, M. S., Tenesaca Lanchi, A. A., Novillo Vicuña, J. P. y Hernandez Rojas, D. L. (2026). Plataforma IoT de supervisión eléctrica multicanal: integración de instrumentación virtual avanzada y dashboard web para la gestión de Smart Campus. Revista Odigos (en revisión).
+
+GitHub genera automáticamente la cita a partir de CITATION.cff (botón "Cite this repository").
+
+Licencia
+
+Distribuido bajo la licencia MIT.
+
+<!-- ===== CORRECCIÓN en docs/raspberry-pi.md, línea 9 ===== --> <!-- Cambiar: - **MCC118** DAQ HAT (8 canales, ±10 V, 16 bits). --> <!-- Por: - **MCC118** DAQ HAT (8 canales, ±10 V, 12 bits). -->
